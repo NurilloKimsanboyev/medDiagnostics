@@ -1,0 +1,91 @@
+export const medicalKnowledge = [
+  {
+    id: 'flu',
+    name: 'Gripp yoki shamollash',
+    area: 'Nafas yo‘llari',
+    urgency: 'O‘rtacha',
+    symptoms: ['isitma', 'yo‘tal', 'tomoq og‘rishi', 'burun oqishi', 'bosh og‘rishi', 'holsizlik'],
+    visualHints: ['general'],
+    recommendations: [
+      'Ko‘proq suyuqlik iching va dam oling.',
+      'Harorat 38.5°C dan oshsa yoki 3 kundan ko‘p davom etsa shifokorga murojaat qiling.',
+      'Nafas qisishi, ko‘krak og‘rig‘i yoki hushdan ketish bo‘lsa tez yordam chaqiring.',
+    ],
+  },
+  {
+    id: 'allergy',
+    name: 'Allergik reaksiya',
+    area: 'Immun tizimi',
+    urgency: 'Kuzatuv kerak',
+    symptoms: ['qichishish', 'aksirish', 'ko‘z yoshlanishi', 'toshma', 'shish', 'burun bitishi'],
+    visualHints: ['redness', 'skin'],
+    recommendations: [
+      'Allergen deb gumon qilingan ovqat, dori yoki muhitdan uzoqlashing.',
+      'Toshma tez tarqalsa yoki yuz-lab shishsa shoshilinch yordam kerak.',
+      'Antigistamin qabul qilishdan oldin shifokor yoki farmatsevt bilan maslahat qiling.',
+    ],
+  },
+  {
+    id: 'dermatitis',
+    name: 'Dermatit yoki teri yallig‘lanishi',
+    area: 'Teri',
+    urgency: 'O‘rtacha',
+    symptoms: ['qizarish', 'quruqlik', 'qichishish', 'teri achishi', 'dog‘', 'pufakcha'],
+    visualHints: ['redness', 'skin'],
+    recommendations: [
+      'Hududni toza va quruq saqlang, tirnashdan saqlaning.',
+      'Yangi kosmetika yoki kimyoviy vositani vaqtincha to‘xtating.',
+      'Yiring, kuchli og‘riq yoki isitma paydo bo‘lsa dermatologga boring.',
+    ],
+  },
+  {
+    id: 'eye-irritation',
+    name: 'Ko‘z qizarishi yoki irritatsiya',
+    area: 'Ko‘z',
+    urgency: 'Kuzatuv kerak',
+    symptoms: ['ko‘z qizarishi', 'ko‘z og‘rishi', 'yoshlanish', 'achishish', 'ko‘rish xiralashishi'],
+    visualHints: ['redness', 'bright'],
+    recommendations: [
+      'Ko‘zni ishqalamaslik va kontakt linzani vaqtincha taqmaslik tavsiya etiladi.',
+      'Toza suv yoki steril eritma bilan yuvish yordam berishi mumkin.',
+      'Ko‘rish pasaysa, kuchli og‘riq bo‘lsa yoki kimyoviy modda tushgan bo‘lsa darhol shifokorga boring.',
+    ],
+  },
+  {
+    id: 'migraine',
+    name: 'Migren yoki kuchli bosh og‘rig‘i',
+    area: 'Asab tizimi',
+    urgency: 'O‘rtacha',
+    symptoms: ['bosh og‘rishi', 'ko‘ngil aynishi', 'yorug‘likka sezgirlik', 'bosh aylanishi', 'qusish'],
+    visualHints: ['general'],
+    recommendations: [
+      'Tinch, qorong‘i xonada dam olishga harakat qiling.',
+      'Suvsizlanish bo‘lmasligi uchun suyuqlik iching.',
+      'Hayotingizdagi eng kuchli bosh og‘rig‘i, nutq buzilishi yoki qo‘l-oyoq uvishishi bo‘lsa tez yordam chaqiring.',
+    ],
+  },
+  {
+    id: 'hypertension',
+    name: 'Qon bosimi ko‘tarilishi ehtimoli',
+    area: 'Yurak-qon tomir',
+    urgency: 'Nazorat zarur',
+    symptoms: ['bosh og‘rishi', 'quloq shang‘illashi', 'yurak urishi', 'ko‘krak og‘rig‘i', 'nafas qisishi'],
+    visualHints: ['general'],
+    recommendations: [
+      'Qon bosimini tonometr bilan qayta o‘lchang va natijani yozib boring.',
+      'Kofein, chekish va og‘ir jismoniy zo‘riqishni vaqtincha kamaytiring.',
+      'Ko‘krak og‘rig‘i, nafas qisishi yoki bosim 180/120 dan yuqori bo‘lsa shoshilinch yordam chaqiring.',
+    ],
+  },
+];
+
+export const redFlags = [
+  'nafas qisishi',
+  'ko‘krak og‘rig‘i',
+  'hushdan ketish',
+  'qon ketishi',
+  'falaj',
+  'nutq buzilishi',
+  '180/120',
+  'kuchli og‘riq',
+];
